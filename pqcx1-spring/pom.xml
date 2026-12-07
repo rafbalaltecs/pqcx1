@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>io.github.rafbalaltecs</groupId>
+        <artifactId>pqcx1-parent</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>pqcx1-spring</artifactId>
+    <packaging>jar</packaging>
+
+    <name>PQC-X1 Spring</name>
+    <description>
+        Integrazione HTTQ per Spring MVC: annotazioni @PQCXController / @PqcxEncrypted,
+        filtro server e interceptor per RestClient. Compatibile con Spring 6.2+ (Boot 3.5)
+        e Spring 7 (Boot 4), Jackson 2 e Jackson 3.
+    </description>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.github.rafbalaltecs</groupId>
+            <artifactId>pqcx1-core</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+
+        <!-- Fornite dall'applicazione: la versione di Spring la sceglie chi usa la libreria -->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-webmvc</artifactId>
+            <version>${spring.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>jakarta.servlet</groupId>
+            <artifactId>jakarta.servlet-api</artifactId>
+            <version>6.0.0</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+</project>

@@ -1,0 +1,24 @@
+# Compila ed esegue i test a ogni push e pull request, su Spring Boot 4.x e 3.5.
+name: Build
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        spring-boot: ['4.2.0', '3.5.16']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+      - run: mvn -B -ntp verify -Dspring-boot.version=${{ matrix.spring-boot }}

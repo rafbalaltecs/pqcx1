@@ -1,0 +1,11 @@
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Chiavi HTTQ: la chiave privata non deve MAI essere pubblicata
+keys/
+*.der
+httq-private*
