@@ -1,5 +1,13 @@
 # PQC-X1 — libreria Java post-quantistica
 
+<p align="center">
+  <img src="docs/img/schiaffo-quantistico.svg" width="820"
+       alt="Un guanto ML-KEM dà uno schiaffo a un lucchetto RSA, mentre un lucchetto ECC vola via">
+</p>
+
+> Un computer quantistico sufficientemente grande, con l'algoritmo di Shor, romperebbe RSA ed ECC.
+> PQC-X1 usa **ML-KEM** (FIPS 203), lo standard NIST progettato per resistere anche a questo.
+
 Libreria Java 25 in più moduli Maven:
 
 | Modulo | Contenuto |

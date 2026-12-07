@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d">
+  <title id="t">La crittografia post-quantistica dà uno schiaffo a quella classica</title>
+  <desc id="d">Un guanto luminoso con la scritta ML-KEM colpisce un lucchetto RSA, che si crepa e vola via insieme a un lucchetto ECC.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#1b0f3b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5ef2ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#5ef2ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glove" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7cf7ff"/>
+      <stop offset="1" stop-color="#2fa8e0"/>
+    </linearGradient>
+    <linearGradient id="lock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1c75b"/>
+      <stop offset="1" stop-color="#b8862b"/>
+    </linearGradient>
+    <linearGradient id="lock2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9ced8"/>
+      <stop offset="1" stop-color="#848b99"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="420" rx="22" fill="url(#bg)"/>
+
+  <!-- stelle / qubit sullo sfondo -->
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="60" cy="50" r="1.6"/><circle cx="180" cy="30" r="1.2"/><circle cx="320" cy="70" r="1.4"/>
+    <circle cx="470" cy="25" r="1.1"/><circle cx="610" cy="55" r="1.5"/><circle cx="760" cy="30" r="1.2"/>
+    <circle cx="900" cy="70" r="1.6"/><circle cx="40" cy="330" r="1.2"/><circle cx="890" cy="300" r="1.3"/>
+    <circle cx="520" cy="350" r="1.1"/>
+  </g>
+  <g fill="none" stroke="#9d7bff" stroke-width="1.5" opacity="0.45">
+    <ellipse cx="120" cy="300" rx="34" ry="12"/>
+    <ellipse cx="120" cy="300" rx="34" ry="12" transform="rotate(60 120 300)"/>
+    <ellipse cx="120" cy="300" rx="34" ry="12" transform="rotate(-60 120 300)"/>
+    <circle cx="120" cy="300" r="4" fill="#9d7bff"/>
+  </g>
+
+  <!-- linee di movimento -->
+  <g stroke="#5ef2ff" stroke-linecap="round" fill="none" opacity="0.7">
+    <path d="M70 150 Q200 120 300 150" stroke-width="6"/>
+    <path d="M90 200 Q210 185 300 200" stroke-width="5"/>
+    <path d="M70 250 Q200 255 300 240" stroke-width="4"/>
+  </g>
+
+  <!-- guanto post-quantistico -->
+  <circle cx="390" cy="195" r="150" fill="url(#glow)"/>
+  <g transform="rotate(-12 390 200)">
+    <!-- polsino -->
+    <rect x="250" y="160" width="70" height="90" rx="14" fill="#1d6fa3"/>
+    <text x="285" y="211" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="800"
+          fill="#ffffff" text-anchor="middle" transform="rotate(-90 285 206)">ML-KEM</text>
+    <!-- palmo -->
+    <rect x="310" y="150" width="120" height="110" rx="34" fill="url(#glove)"/>
+    <!-- dita -->
+    <rect x="405" y="148" width="95" height="26" rx="13" fill="url(#glove)"/>
+    <rect x="412" y="177" width="104" height="26" rx="13" fill="url(#glove)"/>
+    <rect x="410" y="206" width="98" height="26" rx="13" fill="url(#glove)"/>
+    <rect x="402" y="235" width="80" height="24" rx="12" fill="url(#glove)"/>
+    <!-- pollice -->
+    <rect x="345" y="112" width="34" height="70" rx="17" fill="url(#glove)" transform="rotate(-38 362 150)"/>
+    <!-- dettagli -->
+    <g stroke="#1d6fa3" stroke-width="2" fill="none" opacity="0.6">
+      <path d="M430 174 h60"/><path d="M432 203 h70"/><path d="M430 232 h62"/>
+    </g>
+    <text x="365" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="900"
+          fill="#0b3a5c" text-anchor="middle">PQ</text>
+  </g>
+
+  <!-- impatto -->
+  <polygon fill="#ffd23f" stroke="#ff7a1a" stroke-width="4" stroke-linejoin="round"
+           points="560,120 585,160 630,140 612,182 660,195 612,212 634,256 588,236 566,280 548,236 500,252 526,210 480,192 528,178 508,136 550,160"/>
+  <text x="571" y="207" font-family="Impact, Arial Black, sans-serif" font-size="30" fill="#c0261d"
+        text-anchor="middle" transform="rotate(-8 571 200)">SLAP!</text>
+
+  <!-- lucchetto RSA colpito -->
+  <g transform="rotate(24 760 220)">
+    <path d="M715 190 v-38 a45 45 0 0 1 90 0 v38" fill="none" stroke="#9aa3b2" stroke-width="16" stroke-linecap="round"/>
+    <rect x="690" y="185" width="140" height="115" rx="18" fill="url(#lock)" stroke="#7a5714" stroke-width="3"/>
+    <text x="760" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="900"
+          fill="#4a3208" text-anchor="middle">RSA</text>
+    <text x="760" y="266" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700"
+          fill="#4a3208" text-anchor="middle">2048</text>
+    <!-- crepa -->
+    <path d="M722 186 l18 30 l-14 18 l22 26 l-10 22 l16 18" fill="none" stroke="#2b1c03" stroke-width="3.5"
+          stroke-linejoin="round"/>
+    <!-- occhi storditi -->
+    <g stroke="#2b1c03" stroke-width="3" stroke-linecap="round">
+      <path d="M776 278 l10 10 M786 278 l-10 10"/>
+      <path d="M800 278 l10 10 M810 278 l-10 10"/>
+    </g>
+  </g>
+
+  <!-- stelline da stordimento -->
+  <g fill="#ffd23f">
+    <polygon points="700,95 705,108 719,108 708,116 712,130 700,121 688,130 692,116 681,108 695,108"/>
+    <polygon points="840,110 844,120 855,120 846,127 849,138 840,131 831,138 834,127 825,120 836,120"/>
+    <polygon points="880,215 883,223 892,223 885,228 888,237 880,232 872,237 875,228 868,223 877,223"/>
+  </g>
+  <path d="M690 112 q70 -40 150 5" fill="none" stroke="#ffd23f" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <!-- lucchetto ECC che vola via -->
+  <g transform="rotate(-30 880 345)">
+    <path d="M862 335 v-16 a18 18 0 0 1 36 0 v16" fill="none" stroke="#9aa3b2" stroke-width="7" stroke-linecap="round"/>
+    <rect x="850" y="332" width="60" height="48" rx="9" fill="url(#lock2)" stroke="#555c69" stroke-width="2"/>
+    <text x="880" y="362" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="900"
+          fill="#2c313a" text-anchor="middle">ECC</text>
+  </g>
+  <g stroke="#c9ced8" stroke-width="3" stroke-linecap="round" opacity="0.6">
+    <path d="M820 380 l-22 8"/><path d="M826 395 l-20 10"/>
+  </g>
+
+  <!-- didascalia -->
+  <text x="480" y="385" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800"
+        fill="#ffffff" text-anchor="middle">Q-Day in arrivo: RSA ed ECC non reggono il colpo.</text>
+  <text x="480" y="408" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15"
+        fill="#9fb3d9" text-anchor="middle">PQC-X1 · ML-KEM (FIPS 203) · pronta per Java e Spring</text>
+</svg>
